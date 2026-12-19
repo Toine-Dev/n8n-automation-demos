@@ -8,4 +8,6 @@ workflow does, why it is built that way, how to set it up and what its limits ar
 ## Demos
 - [Inbox triage](inbox-triage/): reads customer emails, logs them in a Google Sheet with their
   urgency, and drafts a reply to each quote request for a person to approve.
-- Lead intake: coming.
+- [Lead intake](lead-intake/): takes trade-account requests from a web form, checks each one
+  against the business's own website, scores it hot, warm or cold with fixed rules, saves it in
+  Airtable and tells sales about hot leads.
