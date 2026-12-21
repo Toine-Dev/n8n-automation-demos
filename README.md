@@ -11,3 +11,10 @@ workflow does, why it is built that way, how to set it up and what its limits ar
 - [Lead intake](lead-intake/): takes trade-account requests from a web form, checks each one
   against the business's own website, scores it hot, warm or cold with fixed rules, saves it in
   Airtable and tells sales about hot leads.
+
+## Licence
+The workflows and documentation in this repository are under the MIT licence (see
+[LICENSE](LICENSE)). n8n itself is not part of this repository and is under its own licence.
+
+The test businesses, people and website texts are invented for these demos; any match with a real
+business is coincidental.
